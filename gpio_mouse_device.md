@@ -42,4 +42,8 @@ Switches is active LOW and uses the internal pullup resistors
 modprobe gpio_mouse_device pullup polarity=1 up=23 down=17 left=18 right=21 bleft=22
 ```
 
+### References
+* [include/linux/gpio_mouse.h](https://github.com/torvalds/linux/blob/master/include/linux/gpio_mouse.h)
+* [drivers/input/mouse/gpio_mouse.c](https://github.com/torvalds/linux/blob/master/drivers/input/mouse/gpio_mouse.c)
+
 ![piwik](https://tronnes-org.secure.domeneshop.no/piwik/piwik.php?idsite=5&rec=1&action_name=gpio_mouse_device)
