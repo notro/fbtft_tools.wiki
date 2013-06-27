@@ -9,10 +9,6 @@ modprobe gpio_mouse_device up=GPIO down=GPIO left=GPIO right=GPIO bleft=GPIO
 
 ### Arguments
 
-* **scan_ms**  
-  integer in ms specifying the scan periode (default=10)
-* **polarity**  
-  Pin polarity, active high or low (default=0 high)
 * **up** (required)  
   GPIO line for up value
 * **down** (required)  
@@ -27,6 +23,10 @@ modprobe gpio_mouse_device up=GPIO down=GPIO left=GPIO right=GPIO bleft=GPIO
   GPIO line for middle button
 * **bright**  
   GPIO line for right button
+* **scan_ms**  
+  integer in ms specifying the scan periode (default=10)
+* **polarity**  
+  Pin polarity, active high or low (default=0 high)
 * **pullup**  
   Enable internal pull up resistor for all (only on Raspberry Pi)
 * **pulldown**  
