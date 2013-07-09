@@ -57,7 +57,7 @@ Example setting debounce_interval: ```23:108:::10```
   3 - even more output
 
 ### Example
-Switches is active LOW and uses the internal pullup resistors. Keys is arrow keys and Enter key.
+Switches are active LOW and uses the internal pullup resistors. Keys is arrow keys and Enter key.
 ```text
 modprobe gpio_keys_device pullup active_low keys=23:103,17:108,18:105,21:106,22:28
 ```
