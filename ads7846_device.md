@@ -1,4 +1,4 @@
-**ads7846_device** is a kernel module for registering a ads7846 device.
+**ads7846_device** is a kernel module for registering an ads7846 device.
 
 Usage
 -----
