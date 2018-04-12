@@ -17,7 +17,7 @@ Example setting debounce_interval: ```23:108:::10```
   GPIO number
 * **code**  
   input event code (KEY_*, SW_*)  
-  Find values under the _Keys and buttons_ heading in [include/uapi/linux/input.h](https://github.com/torvalds/linux/blob/master/include/uapi/linux/input.h)
+  Find values under the _Keys and buttons_ heading in [include/uapi/linux/input-event-codes.h](https://github.com/torvalds/linux/blob/master/include/uapi/linux/input-event-codes.h)
 * **type**  
   input event type (EV_KEY=1, EV_SW=5, EV_ABS=3)
 * **active_low**  
